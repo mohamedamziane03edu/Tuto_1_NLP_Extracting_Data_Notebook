@@ -1,0 +1,1290 @@
+[
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Al Hoceima",
+  "Commune": "Imzouren (Mun.)",
+  "Etablissement hospitalier": "Imzouren",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Al Hoceima",
+  "Commune": "Al Hoceima (Mun.)",
+  "Etablissement hospitalier": "Mohamed V",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Al Hoceima",
+  "Commune": "Al Hoceima (Mun.)",
+  "Etablissement hospitalier": "C. d'oncologie d'Al Hoceima",
+  "Catégorie": "CRO"
+ },
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Al Hoceima",
+  "Commune": "Ait Youssef Ou Ali",
+  "Etablissement hospitalier": "Mohammed VI",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Al Hoceima",
+  "Commune": "Targuist (Mun.)",
+  "Etablissement hospitalier": "Targuist",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Chefchaouen",
+  "Commune": "Chefchaouen (Mun.)",
+  "Etablissement hospitalier": "Mohamed V",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Larache",
+  "Commune": "Ksar El Kebir (Mun.)",
+  "Etablissement hospitalier": "Ksar El Kebir",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Larache",
+  "Commune": "Larache (Mun.)",
+  "Etablissement hospitalier": "Lalla Meriem",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Ouezzane",
+  "Commune": "Ouezzane (Mun.)",
+  "Etablissement hospitalier": "Abou Kacem Zahraoui",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Tanger Assilah",
+  "Commune": "Assilah (Mun.)",
+  "Etablissement hospitalier": "Assilah",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Tanger Assilah",
+  "Commune": "Al Madina (Arrond.)",
+  "Etablissement hospitalier": "Mohamed V",
+  "Catégorie": "HR"
+ },
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Tanger Assilah",
+  "Commune": "Al Madina (Arrond.)",
+  "Etablissement hospitalier": "Al Kortobi",
+  "Catégorie": "HR"
+ },
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Tanger Assilah",
+  "Commune": "Al Madina (Arrond.)",
+  "Etablissement hospitalier": "Duc De Tovar",
+  "Catégorie": "HR"
+ },
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Tanger Assilah",
+  "Commune": "Al Madina (Arrond.)",
+  "Etablissement hospitalier": "Centre d'oncologie",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Tanger Assilah",
+  "Commune": "Bni Makada (Arrond.)",
+  "Etablissement hospitalier": "Mohammed Vi",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Tanger Assilah",
+  "Commune": "Gueznaia (Mun.)",
+  "Etablissement hospitalier": "Hôpital mère enfant Mohamed VI",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Tanger Assilah",
+  "Commune": "Gueznaia (Mun.)",
+  "Etablissement hospitalier": "Hôpital psychiatrique Mohamed VI",
+  "Catégorie": "CPU"
+ },
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Tanger Assilah",
+  "Commune": "Gueznaia (Mun.)",
+  "Etablissement hospitalier": "Hôpital des spécialité Mohamed VI",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Tanger Assilah",
+  "Commune": "Mghogha (Arrond.)",
+  "Etablissement hospitalier": "Arrazi",
+  "Catégorie": "HPsyR"
+ },
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Tetouan",
+  "Commune": "Tétouan (Mun.)",
+  "Etablissement hospitalier": "Hôpital.Civil",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Tetouan",
+  "Commune": "Tétouan (Mun.)",
+  "Etablissement hospitalier": "Errazi",
+  "Catégorie": "HPsyP"
+ },
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Tetouan",
+  "Commune": "Dar Bni Karrich",
+  "Etablissement hospitalier": "Ben Karrich",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Mdiq-Fnideq",
+  "Commune": "Fnideq (Mun.)",
+  "Etablissement hospitalier": "Hassan II",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Tanger-Tetouan-Al Hoceima",
+  "Province/Délégation": "Mdiq-Fnideq",
+  "Commune": "M'Diq (Mun.)",
+  "Etablissement hospitalier": "Mohammed VI",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Oriental",
+  "Province/Délégation": "Berkane",
+  "Commune": "Ahfir (Mun.)",
+  "Etablissement hospitalier": "Ahfir",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Oriental",
+  "Province/Délégation": "Berkane",
+  "Commune": "Berkane (Mun.)",
+  "Etablissement hospitalier": "Edderak",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Oriental",
+  "Province/Délégation": "Berkane",
+  "Commune": "Saidia (Mun.)",
+  "Etablissement hospitalier": "Saidia",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Oriental",
+  "Province/Délégation": "Driouch",
+  "Commune": "Driouch (Mun.)",
+  "Etablissement hospitalier": "Driouch",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Oriental",
+  "Province/Délégation": "Driouch",
+  "Commune": "Midar (Mun.)",
+  "Etablissement hospitalier": "Midar",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Oriental",
+  "Province/Délégation": "Figuig",
+  "Commune": "Bouarfa (Mun.)",
+  "Etablissement hospitalier": "Hassan II",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Oriental",
+  "Province/Délégation": "Figuig",
+  "Commune": "Talsint",
+  "Etablissement hospitalier": "Talsint",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Oriental",
+  "Province/Délégation": "Figuig",
+  "Commune": "Figuig (Mun.)",
+  "Etablissement hospitalier": "Figuig",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Oriental",
+  "Province/Délégation": "Guercif",
+  "Commune": "Guercif (Mun.)",
+  "Etablissement hospitalier": "Guercif",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Oriental",
+  "Province/Délégation": "Jerada",
+  "Commune": "Laaouinate",
+  "Etablissement hospitalier": "Jrada",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Oriental",
+  "Province/Délégation": "Nador",
+  "Commune": "Zaio (Mun.)",
+  "Etablissement hospitalier": "Zaio",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Oriental",
+  "Province/Délégation": "Nador",
+  "Commune": "Nador (Mun.)",
+  "Etablissement hospitalier": "Hassani",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Oriental",
+  "Province/Délégation": "Nador",
+  "Commune": "Al Aaroui (Mun.)",
+  "Etablissement hospitalier": "Mohammed Vi",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Oriental",
+  "Province/Délégation": "Oujda Angad",
+  "Commune": "Oujda (Mun.)",
+  "Etablissement hospitalier": "Al Farabi",
+  "Catégorie": "HR"
+ },
+ {
+  "Région": "Oriental",
+  "Province/Délégation": "Oujda Angad",
+  "Commune": "Oujda (Mun.)",
+  "Etablissement hospitalier": "Centre Régional d'oncologie",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Oriental",
+  "Province/Délégation": "Oujda Angad",
+  "Commune": "Oujda (Mun.)",
+  "Etablissement hospitalier": "Hôpital Psychiatrique",
+  "Catégorie": "CPU"
+ },
+ {
+  "Région": "Oriental",
+  "Province/Délégation": "Oujda Angad",
+  "Commune": "Oujda (Mun.)",
+  "Etablissement hospitalier": "Hôpital des Spécialitéss",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Oriental",
+  "Province/Délégation": "Oujda Angad",
+  "Commune": "Oujda (Mun.)",
+  "Etablissement hospitalier": "Hôpital Mère-Enfant",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Oriental",
+  "Province/Délégation": "Taourirt",
+  "Commune": "Taourirt (Mun.)",
+  "Etablissement hospitalier": "Taourirt",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Oriental",
+  "Province/Délégation": "Taourirt",
+  "Commune": "El Aioun Sidi Mellouk (Mun.)",
+  "Etablissement hospitalier": "HPr Laayoune Sidi Mellouk",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Fès-Meknès",
+  "Province/Délégation": "Meknes",
+  "Commune": "Meknès (Mun.)",
+  "Etablissement hospitalier": "Sidi Said",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Fès-Meknès",
+  "Province/Délégation": "Meknes",
+  "Commune": "Meknès (Mun.)",
+  "Etablissement hospitalier": "Mohamed V",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Fès-Meknès",
+  "Province/Délégation": "Meknes",
+  "Commune": "Meknès (Mun.)",
+  "Etablissement hospitalier": "Pagnon",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Fès-Meknès",
+  "Province/Délégation": "Meknes",
+  "Commune": "Meknès (Mun.)",
+  "Etablissement hospitalier": "Moulay Ismail",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Fès-Meknès",
+  "Province/Délégation": "Meknes",
+  "Commune": "Meknès (Mun.)",
+  "Etablissement hospitalier": "Centre d'oncologie",
+  "Catégorie": "CRO"
+ },
+ {
+  "Région": "Fès-Meknès",
+  "Province/Délégation": "Boulemane",
+  "Commune": "Missour (Mun.)",
+  "Etablissement hospitalier": "Marche Verte",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Fès-Meknès",
+  "Province/Délégation": "Boulemane",
+  "Commune": "Outat El Haj (Mun.)",
+  "Etablissement hospitalier": "S. Ahmed B. Driss Missouri",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Fès-Meknès",
+  "Province/Délégation": "El Hajeb",
+  "Commune": "El Hajeb (Mun.)",
+  "Etablissement hospitalier": "Prince My Hassan",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Fès-Meknès",
+  "Province/Délégation": "Fes",
+  "Commune": "El Mariniyine (Arrond.)",
+  "Etablissement hospitalier": "Ibn Al Khatib",
+  "Catégorie": "HR"
+ },
+ {
+  "Région": "Fès-Meknès",
+  "Province/Délégation": "Fes",
+  "Commune": "El Mariniyine (Arrond.)",
+  "Etablissement hospitalier": "Ibn Al Hassan",
+  "Catégorie": "CPU"
+ },
+ {
+  "Région": "Fès-Meknès",
+  "Province/Délégation": "Fes",
+  "Commune": "Agdal (Arrond.)",
+  "Etablissement hospitalier": "Al Ghassani",
+  "Catégorie": "HR"
+ },
+ {
+  "Région": "Fès-Meknès",
+  "Province/Délégation": "Fes",
+  "Commune": "Agdal (Arrond.)",
+  "Etablissement hospitalier": "Ibn Al Baitar",
+  "Catégorie": "HR"
+ },
+ {
+  "Région": "Fès-Meknès",
+  "Province/Délégation": "Fes",
+  "Commune": "Saiss (Arrond.)",
+  "Etablissement hospitalier": "Hôpital d'Oncologie",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Fès-Meknès",
+  "Province/Délégation": "Fes",
+  "Commune": "Saiss (Arrond.)",
+  "Etablissement hospitalier": "Hôpital des spécialités",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Fès-Meknès",
+  "Province/Délégation": "Fes",
+  "Commune": "Saiss (Arrond.)",
+  "Etablissement hospitalier": "Hôpital Mère-Enfant",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Fès-Meknès",
+  "Province/Délégation": "Fes",
+  "Commune": "Fès-Médina (Arrond.)",
+  "Etablissement hospitalier": "Omar Drissi",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Fès-Meknès",
+  "Province/Délégation": "Ifrane",
+  "Commune": "Ifrane (Mun.)",
+  "Etablissement hospitalier": "Ifrane",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Fès-Meknès",
+  "Province/Délégation": "Ifrane",
+  "Commune": "Azrou (Mun.)",
+  "Etablissement hospitalier": "20 Aout (Azrou)",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Fès-Meknès",
+  "Province/Délégation": "Sefrou",
+  "Commune": "Sefrou (Mun.)",
+  "Etablissement hospitalier": "Mohamed V",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Fès-Meknès",
+  "Province/Délégation": "Taounate",
+  "Commune": "Ghafsai (Mun.)",
+  "Etablissement hospitalier": "Hassan II",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Fès-Meknès",
+  "Province/Délégation": "Taounate",
+  "Commune": "Taounate (Mun.)",
+  "Etablissement hospitalier": "Taounate",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Fès-Meknès",
+  "Province/Délégation": "Taza",
+  "Commune": "Taza (Mun.)",
+  "Etablissement hospitalier": "Ibn Baja",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Rabat-Salé-Kénitra",
+  "Province/Délégation": "Kenitra",
+  "Commune": "Kénitra (Mun.)",
+  "Etablissement hospitalier": "Al Idrissi",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Rabat-Salé-Kénitra",
+  "Province/Délégation": "Kenitra",
+  "Commune": "Kénitra (Mun.)",
+  "Etablissement hospitalier": "Azzamouri",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Rabat-Salé-Kénitra",
+  "Province/Délégation": "Kenitra",
+  "Commune": "Souk El Arbaa (Mun.)",
+  "Etablissement hospitalier": "Zoubir Skirej",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Rabat-Salé-Kénitra",
+  "Province/Délégation": "Khémisset",
+  "Commune": "Khémisset (Mun.)",
+  "Etablissement hospitalier": "Khémisset",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Rabat-Salé-Kénitra",
+  "Province/Délégation": "Khémisset",
+  "Commune": "Rommani (Mun.)",
+  "Etablissement hospitalier": "Roummani",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Rabat-Salé-Kénitra",
+  "Province/Délégation": "Khémisset",
+  "Commune": "Tiflet (Mun.)",
+  "Etablissement hospitalier": "Tiflet",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Rabat-Salé-Kénitra",
+  "Province/Délégation": "Rabat",
+  "Commune": "Agdal Riyad (Arrond.)",
+  "Etablissement hospitalier": "Ibn Sina",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Rabat-Salé-Kénitra",
+  "Province/Délégation": "Rabat",
+  "Commune": "Agdal Riyad (Arrond.)",
+  "Etablissement hospitalier": "Hôpital Des Spécialités",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Rabat-Salé-Kénitra",
+  "Province/Délégation": "Rabat",
+  "Commune": "Agdal Riyad (Arrond.)",
+  "Etablissement hospitalier": "Maternité Souissi",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Rabat-Salé-Kénitra",
+  "Province/Délégation": "Rabat",
+  "Commune": "Agdal Riyad (Arrond.)",
+  "Etablissement hospitalier": "Hôpital D'enfants",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Rabat-Salé-Kénitra",
+  "Province/Délégation": "Rabat",
+  "Commune": "Agdal Riyad (Arrond.)",
+  "Etablissement hospitalier": "Maternité Orangers",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Rabat-Salé-Kénitra",
+  "Province/Délégation": "Rabat",
+  "Commune": "Agdal Riyad (Arrond.)",
+  "Etablissement hospitalier": "Med Ben Abdellah",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Rabat-Salé-Kénitra",
+  "Province/Délégation": "Rabat",
+  "Commune": "Hassan (Arrond.)",
+  "Etablissement hospitalier": "Moulay Youssef (Ancien hôpital de Rabat)",
+  "Catégorie": "HR"
+ },
+ {
+  "Région": "Rabat-Salé-Kénitra",
+  "Province/Délégation": "Salé",
+  "Commune": "Tabriquet (Arrond.)",
+  "Etablissement hospitalier": "My Youssef",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Rabat-Salé-Kénitra",
+  "Province/Délégation": "Salé",
+  "Commune": "Tabriquet (Arrond.)",
+  "Etablissement hospitalier": "Arrazi",
+  "Catégorie": "CPU"
+ },
+ {
+  "Région": "Rabat-Salé-Kénitra",
+  "Province/Délégation": "Salé",
+  "Commune": "Bab Lamrissa (Arrond.)",
+  "Etablissement hospitalier": "El Ayachi",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Rabat-Salé-Kénitra",
+  "Province/Délégation": "Salé",
+  "Commune": "Hssaine (Arrond.)",
+  "Etablissement hospitalier": "Moulay Abdellah (Hôp.préféctoral)",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Rabat-Salé-Kénitra",
+  "Province/Délégation": "Sidi Kacem",
+  "Commune": "Jorf El Melha (Mun.)",
+  "Etablissement hospitalier": "Jorf Elmelha",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Rabat-Salé-Kénitra",
+  "Province/Délégation": "Sidi Kacem",
+  "Commune": "Sidi Kacem (Mun.)",
+  "Etablissement hospitalier": "Sidi Kacem",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Rabat-Salé-Kénitra",
+  "Province/Délégation": "Sidi Slimane",
+  "Commune": "Sidi Slimane (Mun.)",
+  "Etablissement hospitalier": "Sidi Slimane",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Rabat-Salé-Kénitra",
+  "Province/Délégation": "Skhirate-Temara",
+  "Commune": "Témara (Mun.)",
+  "Etablissement hospitalier": "Princesse Lalla Aicha (Ancien Sidi Lahcen)",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Béni Mellal-Khénifra",
+  "Province/Délégation": "Azilal",
+  "Commune": "Demnate (Mun.)",
+  "Etablissement hospitalier": "Demnate",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Béni Mellal-Khénifra",
+  "Province/Délégation": "Azilal",
+  "Commune": "Azilal (Mun.)",
+  "Etablissement hospitalier": "Haut Atlas Central",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Béni Mellal-Khénifra",
+  "Province/Délégation": "Beni Mellal",
+  "Commune": "Kasba Tadla (Mun.)",
+  "Etablissement hospitalier": "Moulay Ismail",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Béni Mellal-Khénifra",
+  "Province/Délégation": "Beni Mellal",
+  "Commune": "Béni Mellal (Mun.)",
+  "Etablissement hospitalier": "Beni Mellal",
+  "Catégorie": "HR"
+ },
+ {
+  "Région": "Béni Mellal-Khénifra",
+  "Province/Délégation": "Beni Mellal",
+  "Commune": "Ouled M'Barek",
+  "Etablissement hospitalier": "Beni Mellal",
+  "Catégorie": "CRO"
+ },
+ {
+  "Région": "Béni Mellal-Khénifra",
+  "Province/Délégation": "Fkih Ben Saleh",
+  "Commune": "Fquih Ben Salah (Mun.)",
+  "Etablissement hospitalier": "Fquih Ben Salah",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Béni Mellal-Khénifra",
+  "Province/Délégation": "Fkih Ben Saleh",
+  "Commune": "Fquih Ben Salah (Mun.)",
+  "Etablissement hospitalier": "Souk Sebt",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Béni Mellal-Khénifra",
+  "Province/Délégation": "Khenifra",
+  "Commune": "M'Rirt (Mun.)",
+  "Etablissement hospitalier": "M'Rirt",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Béni Mellal-Khénifra",
+  "Province/Délégation": "Khenifra",
+  "Commune": "Khenifra (Mun.)",
+  "Etablissement hospitalier": "Khenifra",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Béni Mellal-Khénifra",
+  "Province/Délégation": "Khouribga",
+  "Commune": "Oued Zem (Mun.)",
+  "Etablissement hospitalier": "Oued.Zem",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Béni Mellal-Khénifra",
+  "Province/Délégation": "Khouribga",
+  "Commune": "Bejaad (Mun.)",
+  "Etablissement hospitalier": "Mohamed VI",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Béni Mellal-Khénifra",
+  "Province/Délégation": "Khouribga",
+  "Commune": "Khouribga (Mun.)",
+  "Etablissement hospitalier": "Hassan II",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Benslimane",
+  "Commune": "Benslimane (Mun.)",
+  "Etablissement hospitalier": "Benslimane (Hassan II)",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Berrechid",
+  "Commune": "Berrechid (Mun.)",
+  "Etablissement hospitalier": "Berrchid",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Berrechid",
+  "Commune": "Berrechid (Mun.)",
+  "Etablissement hospitalier": "Errazi",
+  "Catégorie": "HPsyP"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "El Jadida",
+  "Commune": "El Jadida (Mun.)",
+  "Etablissement hospitalier": "Mohamed V",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "El Jadida",
+  "Commune": "Azemmour (Mun.)",
+  "Etablissement hospitalier": "Azemmour",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Mediouna",
+  "Commune": "Mediouna (Mun.)",
+  "Etablissement hospitalier": "Mediouna",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Mediouna",
+  "Commune": "Sidi Hajjaj Oued Hassar",
+  "Etablissement hospitalier": "Tit Mellil",
+  "Catégorie": "HPsyP"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Mohammedia",
+  "Commune": "Mohammadia (Mun.)",
+  "Etablissement hospitalier": "My Abdellah",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Nouaceur",
+  "Commune": "Dar Bouazza (Mun.)",
+  "Etablissement hospitalier": "Prince My Hassan",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Nouaceur",
+  "Commune": "Bouskoura (Mun.)",
+  "Etablissement hospitalier": "Bouskoura",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Settat",
+  "Commune": "Ben Ahmed (Mun.)",
+  "Etablissement hospitalier": "Ben Ahmed",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Settat",
+  "Commune": "Settat (Mun.)",
+  "Etablissement hospitalier": "Hassan II",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Sidi Bennour",
+  "Commune": "Sidi Bennour (Mun.)",
+  "Etablissement hospitalier": "Sidi Bennour",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Sidi Bennour",
+  "Commune": "Zemamra (Mun.)",
+  "Etablissement hospitalier": "Zmamra",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Casablanca Anfa",
+  "Commune": "Sidi Belyout (Arrond.)",
+  "Etablissement hospitalier": "My Youssef",
+  "Catégorie": "HR"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Casablanca Anfa",
+  "Commune": "El Maarif (Arrond.)",
+  "Etablissement hospitalier": "20 Aout 1953",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Casablanca Anfa",
+  "Commune": "El Maarif (Arrond.)",
+  "Etablissement hospitalier": "Ibn Rochd",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Casablanca Anfa",
+  "Commune": "El Maarif (Arrond.)",
+  "Etablissement hospitalier": "Hôpital D'enfants",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Al Fida-Mers Sultan",
+  "Commune": "Al-Fida (Arrond.)",
+  "Etablissement hospitalier": "Mohamed Baouafi",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Aïn Sebaâ-Hay Mohammadi",
+  "Commune": "Hay Mohammadi (Arrond.)",
+  "Etablissement hospitalier": "Mohamed V",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Hay Hassani",
+  "Commune": "Hay-Hassani (Arrond.)",
+  "Etablissement hospitalier": "El Hassani",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Aïn Chok",
+  "Commune": "Aîn-Chock (Arrond.)",
+  "Etablissement hospitalier": "Centre de Léprologie",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Aïn Chok",
+  "Commune": "Aîn-Chock (Arrond.)",
+  "Etablissement hospitalier": "Mohamed Sekkat",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Sidi Bernoussi",
+  "Commune": "Sidi Bernoussi (Arrond.)",
+  "Etablissement hospitalier": "Al Mansour",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Sidi Bernoussi",
+  "Commune": "Sidi Moumen (Arrond.)",
+  "Etablissement hospitalier": "HPr Sidi Moumen",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Ben Msick",
+  "Commune": "Ben M'Sick (Arrond.)",
+  "Etablissement hospitalier": "Ben Msick",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Casablanca-Settat",
+  "Province/Délégation": "Moulay Rachid",
+  "Commune": "Sidi Othmane (Arrond.)",
+  "Etablissement hospitalier": "Sidi Othmane",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Marrakech-Safi",
+  "Province/Délégation": "Al Haouz",
+  "Commune": "Tahannaout (Mun.)",
+  "Etablissement hospitalier": "Mohammed VI",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Marrakech-Safi",
+  "Province/Délégation": "Chichaoua",
+  "Commune": "Imintanoute (Mun.)",
+  "Etablissement hospitalier": "Imintanoute",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Marrakech-Safi",
+  "Province/Délégation": "Chichaoua",
+  "Commune": "Chichaoua (Mun.)",
+  "Etablissement hospitalier": "Mohamed Vi",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Marrakech-Safi",
+  "Province/Délégation": "El Kelaa Des Sraghna",
+  "Commune": "Tamallalt (Mun.)",
+  "Etablissement hospitalier": "Princesse Lalla Khadija",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Marrakech-Safi",
+  "Province/Délégation": "El Kelaa Des Sraghna",
+  "Commune": "El Kelaâ des Sraghna (Mun.)",
+  "Etablissement hospitalier": "Assalama",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Marrakech-Safi",
+  "Province/Délégation": "El Kelaa Des Sraghna",
+  "Commune": "El Kelaâ des Sraghna (Mun.)",
+  "Etablissement hospitalier": "Hôpital psychiatrique",
+  "Catégorie": "HPsyP"
+ },
+ {
+  "Région": "Marrakech-Safi",
+  "Province/Délégation": "Essaouira",
+  "Commune": "Essaouira (Mun.)",
+  "Etablissement hospitalier": "Sidi Med Ben Abdellah",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Marrakech-Safi",
+  "Province/Délégation": "Marrakech",
+  "Commune": "Marrakech-Médina (Arrond.)",
+  "Etablissement hospitalier": "Ibn Zohr",
+  "Catégorie": "HR"
+ },
+ {
+  "Région": "Marrakech-Safi",
+  "Province/Délégation": "Marrakech",
+  "Commune": "Marrakech-Médina (Arrond.)",
+  "Etablissement hospitalier": "El Antaki",
+  "Catégorie": "HR"
+ },
+ {
+  "Région": "Marrakech-Safi",
+  "Province/Délégation": "Marrakech",
+  "Commune": "Saada",
+  "Etablissement hospitalier": "Saada",
+  "Catégorie": "HPsyR"
+ },
+ {
+  "Région": "Marrakech-Safi",
+  "Province/Délégation": "Marrakech",
+  "Commune": "Gueliz (Arrond.)",
+  "Etablissement hospitalier": "Ibn Tofeil",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Marrakech-Safi",
+  "Province/Délégation": "Marrakech",
+  "Commune": "Gueliz (Arrond.)",
+  "Etablissement hospitalier": "Ibn Nafis",
+  "Catégorie": "CPU"
+ },
+ {
+  "Région": "Marrakech-Safi",
+  "Province/Délégation": "Marrakech",
+  "Commune": "Gueliz (Arrond.)",
+  "Etablissement hospitalier": "Hopital Mère-Enfant",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Marrakech-Safi",
+  "Province/Délégation": "Marrakech",
+  "Commune": "Gueliz (Arrond.)",
+  "Etablissement hospitalier": "Centre d'Hématologie Oncologie",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Marrakech-Safi",
+  "Province/Délégation": "Marrakech",
+  "Commune": "Gueliz (Arrond.)",
+  "Etablissement hospitalier": "Arrazi",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Marrakech-Safi",
+  "Province/Délégation": "Marrakech",
+  "Commune": "Ménara (Arrond.)",
+  "Etablissement hospitalier": "Mhamid",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Marrakech-Safi",
+  "Province/Délégation": "Marrakech",
+  "Commune": "Sidi Youssef Ben Ali (Arrond.)",
+  "Etablissement hospitalier": "Charifa",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Marrakech-Safi",
+  "Province/Délégation": "Rehamena",
+  "Commune": "Ben Guerir (Mun.)",
+  "Etablissement hospitalier": "Benguerir",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Marrakech-Safi",
+  "Province/Délégation": "Safi",
+  "Commune": "Safi (Mun.)",
+  "Etablissement hospitalier": "Mohamed V",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Marrakech-Safi",
+  "Province/Délégation": "Safi",
+  "Commune": "Safi (Mun.)",
+  "Etablissement hospitalier": "Aisha",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Marrakech-Safi",
+  "Province/Délégation": "Youssoufia",
+  "Commune": "Youssoufia (Mun.)",
+  "Etablissement hospitalier": "Lalla Hasna",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Drâa-Tafilalet",
+  "Province/Délégation": "Errachidia",
+  "Commune": "Arfoud (Mun.)",
+  "Etablissement hospitalier": "Erfoud",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Drâa-Tafilalet",
+  "Province/Délégation": "Errachidia",
+  "Commune": "Errachidia (Mun.)",
+  "Etablissement hospitalier": "My Ali Cherif",
+  "Catégorie": "HR"
+ },
+ {
+  "Région": "Drâa-Tafilalet",
+  "Province/Délégation": "Errachidia",
+  "Commune": "Errachidia (Mun.)",
+  "Etablissement hospitalier": "Hôpital Amir Soultan Ibn Abdelaziz",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Drâa-Tafilalet",
+  "Province/Délégation": "Errachidia",
+  "Commune": "Goulmima (Mun.)",
+  "Etablissement hospitalier": "20 Aout (Goulmima)",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Drâa-Tafilalet",
+  "Province/Délégation": "Midelt",
+  "Commune": "Midelt (Mun.)",
+  "Etablissement hospitalier": "Midelt",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Drâa-Tafilalet",
+  "Province/Délégation": "Midelt",
+  "Commune": "Er-rich (Mun.)",
+  "Etablissement hospitalier": "HPr Rich",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Drâa-Tafilalet",
+  "Province/Délégation": "Ouarzazate",
+  "Commune": "Ouarzazate (Mun.)",
+  "Etablissement hospitalier": "Sidi Hssain Bencer",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Drâa-Tafilalet",
+  "Province/Délégation": "Ouarzazate",
+  "Commune": "Ouarzazate (Mun.)",
+  "Etablissement hospitalier": "Bougafer",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Drâa-Tafilalet",
+  "Province/Délégation": "Tinghir",
+  "Commune": "Kalaat M'Gouna (Mun.)",
+  "Etablissement hospitalier": "HPr Kalaat M'gouna",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Drâa-Tafilalet",
+  "Province/Délégation": "Tinghir",
+  "Commune": "Tinghir (Mun.)",
+  "Etablissement hospitalier": "Tinghir ",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Drâa-Tafilalet",
+  "Province/Délégation": "Tinghir",
+  "Commune": "Boumalne Dades (Mun.)",
+  "Etablissement hospitalier": "Boumalène Dades",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Drâa-Tafilalet",
+  "Province/Délégation": "Zagora",
+  "Commune": "Zagora (Mun.)",
+  "Etablissement hospitalier": "Zagora",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Souss-Massa",
+  "Province/Délégation": "Agadir Ida Ou Tanane",
+  "Commune": "Agadir (Mun.)",
+  "Etablissement hospitalier": "Hassan II",
+  "Catégorie": "HR"
+ },
+ {
+  "Région": "Souss-Massa",
+  "Province/Délégation": "Agadir Ida Ou Tanane",
+  "Commune": "Agadir (Mun.)",
+  "Etablissement hospitalier": "C. d'Oncologie d'Agadir",
+  "Catégorie": "CRO"
+ },
+ {
+  "Région": "Souss-Massa",
+  "Province/Délégation": "Agadir Ida Ou Tanane",
+  "Commune": "Agadir (Mun.)",
+  "Etablissement hospitalier": "Hôpital des Spécialités",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Souss-Massa",
+  "Province/Délégation": "Agadir Ida Ou Tanane",
+  "Commune": "Agadir (Mun.)",
+  "Etablissement hospitalier": "Hôpital Mère & Enfant",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Souss-Massa",
+  "Province/Délégation": "Agadir Ida Ou Tanane",
+  "Commune": "Agadir (Mun.)",
+  "Etablissement hospitalier": "Centre d’Oncologie",
+  "Catégorie": "HIR"
+ },
+ {
+  "Région": "Souss-Massa",
+  "Province/Délégation": "Agadir Ida Ou Tanane",
+  "Commune": "Agadir (Mun.)",
+  "Etablissement hospitalier": "Hôpital Psychiatrique",
+  "Catégorie": "CPU"
+ },
+ {
+  "Région": "Souss-Massa",
+  "Province/Délégation": "Chtouka Ait Baha",
+  "Commune": "Biougra (Mun.)",
+  "Etablissement hospitalier": "Mokhtar Soussi",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Souss-Massa",
+  "Province/Délégation": "Inezgane Ait Melloul",
+  "Commune": "Inezgane (Mun.)",
+  "Etablissement hospitalier": "Inezgane",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Souss-Massa",
+  "Province/Délégation": "Taroudant",
+  "Commune": "Oulad Teima (Mun.)",
+  "Etablissement hospitalier": "Oulad Teima",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Souss-Massa",
+  "Province/Délégation": "Taroudant",
+  "Commune": "Taroudannt (Mun.)",
+  "Etablissement hospitalier": "Mokhtar Es-Soussi",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Souss-Massa",
+  "Province/Délégation": "Tata",
+  "Commune": "Tata (Mun.)",
+  "Etablissement hospitalier": "Tata",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Souss-Massa",
+  "Province/Délégation": "Tiznit",
+  "Commune": "Tiznit (Mun.)",
+  "Etablissement hospitalier": "Hassan 1er",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Souss-Massa",
+  "Province/Délégation": "Tiznit",
+  "Commune": "Tiznit (Mun.)",
+  "Etablissement hospitalier": "Houmman El Fatouaki",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Guelmim-Oued Noun",
+  "Province/Délégation": "Assa-zag",
+  "Commune": "Assa (Mun.)",
+  "Etablissement hospitalier": "Assa",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Guelmim-Oued Noun",
+  "Province/Délégation": "Guelmim",
+  "Commune": "Bouizakarne (Mun.)",
+  "Etablissement hospitalier": "Bouizakaren",
+  "Catégorie": "HPr"
+ },
+ {
+  "Région": "Guelmim-Oued Noun",
+  "Province/Délégation": "Guelmim",
+  "Commune": "Guelmim (Mun.)",
+  "Etablissement hospitalier": "Guelmim",
+  "Catégorie": "HR"
+ },
+ {
+  "Région": "Guelmim-Oued Noun",
+  "Province/Délégation": "Sidi Ifni",
+  "Commune": "Sidi Ifni (Mun.)",
+  "Etablissement hospitalier": "Sidi Ifni",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Guelmim-Oued Noun",
+  "Province/Délégation": "Tan Tan",
+  "Commune": "Tan Tan (Mun.)",
+  "Etablissement hospitalier": "Hassan II",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Laayoune-Sakia El Hamra",
+  "Province/Délégation": "Boujdour",
+  "Commune": "Boujdour (Mun.)",
+  "Etablissement hospitalier": "Boujdour",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Laayoune-Sakia El Hamra",
+  "Province/Délégation": "Es Semara",
+  "Commune": "Es-semara (Mun.)",
+  "Etablissement hospitalier": "Es-Smara",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Laayoune-Sakia El Hamra",
+  "Province/Délégation": "Laayoune",
+  "Commune": "Laayoune (Mun.)",
+  "Etablissement hospitalier": "My Hassan Ben El Mehdi",
+  "Catégorie": "HR"
+ },
+ {
+  "Région": "Laayoune-Sakia El Hamra",
+  "Province/Délégation": "Laayoune",
+  "Commune": "Laayoune (Mun.)",
+  "Etablissement hospitalier": "Hassan II",
+  "Catégorie": "HR"
+ },
+ {
+  "Région": "Laayoune-Sakia El Hamra",
+  "Province/Délégation": "Laayoune",
+  "Commune": "Laayoune (Mun.)",
+  "Etablissement hospitalier": "Laayoune",
+  "Catégorie": "CRO"
+ },
+ {
+  "Région": "Laayoune-Sakia El Hamra",
+  "Province/Délégation": "Tarfaya",
+  "Commune": "Tarfaya (Mun.)",
+  "Etablissement hospitalier": "Tarfaya",
+  "Catégorie": "HP"
+ },
+ {
+  "Région": "Eddakhla-Oued Eddahab",
+  "Province/Délégation": "Oued Ed-Dahab",
+  "Commune": "Dakhla (Mun.)",
+  "Etablissement hospitalier": "Hassan II",
+  "Catégorie": "HR"
+ }
+]
